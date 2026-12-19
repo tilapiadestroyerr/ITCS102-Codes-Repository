@@ -126,7 +126,7 @@ while True:
                 answer = input("Your answer: ")
 
                 if answer == "1":
-                    print("CORRECT! 25 is an String.")
+                    print("CORRECT! kamay is an String.")
                 else:
                     print("INCORRECT. The answer is String.")
 
@@ -378,7 +378,7 @@ while True:
                 print("\n\nEXAMPLE FROM YOUR ACTIVITY 19:")
 
                 print("for cat in range(1,5):")
-                print("    for ako in range(1, angsaet + 1):")
+                print("    for ako in range(1, cat + 1):")
                 print('        print("*", end=" ")')
                 print("    print()")
 
